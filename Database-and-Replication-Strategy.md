@@ -1,0 +1,1 @@
+In continuing this RESTful API project the standard database would be a [MySQL]() relational database. 
